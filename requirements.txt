@@ -1,0 +1,17 @@
+packaging==24.2
+PyQt3D==5.15.6
+PyQt5==5.15.10
+PyQt5_sip==12.13.0
+PyQt6==6.7.1
+PyQt6-3D==6.7.0
+PyQt6-Charts==6.7.0
+PyQt6-DataVisualization==6.7.0
+PyQt6-NetworkAuth==6.7.0
+PyQt6-WebEngine==6.7.0
+PyQt6_sip==13.8.0
+PyQtChart==5.15.6
+PyQtDataVisualization==5.15.5
+PyQtNetworkAuth==5.15.5
+PyQtPurchasing==5.15.5
+PyQtWebEngine==5.15.6
+wheel @ file:///opt/homebrew/Cellar/python%403.13/3.13.2/libexec/wheel-0.45.1-py3-none-any.whl#sha256=b9235939e2096903717cb6bfc132267f8a7e46deb2ec3ef9c5e234ea301795d0
